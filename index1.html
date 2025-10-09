@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini E-Commerce</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Mini E-Commerce</h1>
+    <input type="text" id="searchBox" placeholder="Search products..." />
+    <button id="cartButton">🛒 Cart (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <main>
+    <section id="productList" class="products"></section>
+
+    <section id="cartSection" class="cart hidden">
+      <h2>Your Cart</h2>
+      <ul id="cartItems"></ul>
+      <p id="cartTotal">Total: $0</p>
+      <button id="checkoutButton">Checkout</button>
+    </section>
+
+    <section id="checkoutForm" class="checkout hidden">
+      <h2>Checkout</h2>
+      <form id="checkout">
+        <input type="text" id="name" placeholder="Full Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="text" id="address" placeholder="Address" required />
+        <button type="submit">Place Order</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Mini E-Commerce</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
